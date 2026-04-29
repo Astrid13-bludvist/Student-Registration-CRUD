@@ -1,0 +1,31 @@
+.student-list {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table th, .students-table td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.students-table thead th {
+  background: #f7f7fb;
+  font-weight: 700;
+}
+
+.students-table tbody tr:hover {
+  background: #f1f7ff;
+}
+
+.empty {
+  padding: 40px;
+  text-align: center;
+  color: #666;
+}

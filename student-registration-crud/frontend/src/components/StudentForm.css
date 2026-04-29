@@ -1,0 +1,52 @@
+.student-form-wrapper {
+  background: rgba(255,255,255,0.95);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.student-form .form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 12px;
+}
+
+.student-form .form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.student-form .form-group.full-width {
+  flex-basis: 100%;
+}
+
+.student-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.student-form input,
+.student-form select,
+.student-form textarea {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.student-form textarea {
+  min-height: 80px;
+}
+
+.student-form .form-actions {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.error {
+  color: #c82333;
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
